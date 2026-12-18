@@ -1,0 +1,59 @@
+'*****************************************************************************'
+'                                                                             '
+'          CARACTERISTIQUES GENERALES DE LA CONFIGURATION                     '
+'                                                                             '
+'*****************************************************************************'
+'                   Donnees relatives au type de calcul                       '
+'*****************************************************************************'
+'       Facteur de rellaxation (1)--> Estime ,   Doné -->(0)...=     ' 0
+'       Palier ----> Aligné : (1), Non aligné :           (0)..=     ' 1
+'       Palier ----> Poreux : (1), Non poreux :           (0)..=     ' 1
+'       Glissement du palier: (1)--> Oui   ,        Non-->(0)..=     ' 1
+'*****************************************************************************'
+'                   Donnees de discretisation spatiale                        '
+'*****************************************************************************'
+'       Nombre de points en circonférentiel - teta ............=     ' 61
+'       Nombre de points en radial du palier y.................=     ' 101
+'       Nombre de points en axial du palier (impair) - z.......=     ' 21				
+'*****************************************************************************'
+'                       Conditions de fonctionnement                          '
+'*****************************************************************************'
+'       Indice de connsistance (pa.sn).........................=     ' 0.1
+'       Dynamic viscosity (pa.s)...............................=     ' 0.1
+'       Contrainte seuil (pa)..................................=     ' 810.
+'       Indice de comportement - Lubrifiant Non Newtonien (-)..=     ' 1.
+'       Fréquence (Hz) ou vitesse de rotation (rpm) ...........=     ' 870.
+'       Chargement (N).........................................=     ' 1.d5
+'*****************************************************************************'
+'                        Caractéristiques du palier                           '
+'*****************************************************************************'
+'       Excentricite relative (cas statique) (-) ..............=     ' 0.6d0
+'       Coord. du centre de l'arbre suivant ocx (-) ...........=     ' -0.6d0
+'       Coord. du centre de l'arbre suivant ocy (-) ...........=     ' 0.3d0
+'       Angle du mesalignement suivant ocx (-) ................=     ' 0.d0
+'       Angle du mesalignement suivant ocy (-) ................=     ' 0.d0
+'       Perméabilité du revetement poreux en (m2) .............=     ' 2.86d-12
+'       Epaisseur relative du revetement (m)...................=     ' 3.0225d-3
+'       Coef. de glissement de Beavers-Joseph (-)..............=     ' 0.5
+'       Module de Young du matériau (GPa)......................=     ' 60.d9
+'       Coefficient de Poisson du matériau (-).................=     ' 0.22d0
+'*****************************************************************************'
+'                         Geometrie du palier                                 '
+'*****************************************************************************'
+'       Rayon du palier l arbre (m) ...........................=     ' 9.5d-3
+'       Longueur du palier (m) ................................=     ' 33.d-3
+'       Jeu radial (m) ........................................=     ' 85.5d-6
+'*****************************************************************************'
+'             Criteres de convergence et facteurs de relaxation               '
+'*****************************************************************************'
+'       Critere de convergence pression .......................=     ' 1.d-6
+'       Facteur de relaxation pression ........................=     ' 1.15d0
+'       Nombre iterations max - Iterations Picard externes.....=     ' 1000
+'       Nombre iterations max - Iterations internes PSOR.......=     ' 300
+
+
+
+
+
+
+
